@@ -1,0 +1,57 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    text-align: center;
+    background: #f1f6ff;
+    color: #1d2b4f;
+}
+h1 { margin: 0; font-size: 40px; }
+button { font: inherit; cursor: pointer; }
+#zvuk {
+    padding: 8px 20px;
+    border: 0;
+    border-radius: 20px;
+    background: #ffb703;
+}
+table { margin: 16px auto; border-spacing: 10px; }
+
+#slova button {
+    width: 80px;
+    height: 70px;
+    font-size: 34px;
+    font-weight: bold;
+    border: 3px solid #3a6df0;
+    border-radius: 14px;
+    background: white;
+    color: #3a6df0;
+    transition: transform .15s, background .15s;
+}
+#slova button:hover,
+#slova button:focus-visible {
+    transform: scale(1.15);
+    background: #3a6df0;
+    color: white;
+}
+#slova button.izabrano { background: #ffb703; color: #1d2b4f; }
+
+#slike td {
+    width: 160px;
+    padding: 12px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px #0002;
+    font-size: 22px;
+    cursor: pointer;
+}
+#slike img { display: block; width: 96px; height: 96px; margin: 0 auto 8px; }
+footer { font-size: 12px; color: #777; }
+
+@media (max-width: 700px) {
+    #slova button { width: 40px; height: 44px; font-size: 20px; }
+    #slova, #slike { border-spacing: 4px; }
+    #slike td { width: 70px; font-size: 14px; padding: 4px; }
+    #slike img { width: 48px; height: 48px; }
+}

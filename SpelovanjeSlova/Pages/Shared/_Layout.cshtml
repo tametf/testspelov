@@ -1,0 +1,21 @@
+﻿@* SPDX-License-Identifier: GPL-3.0-or-later *@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    @RenderBody()
+
+    <footer>
+        Slobodan softver, licenca GNU GPL v3 ili novija (datoteka LICENSE), bez ikakve garancije.
+        Slike: <a href="https://github.com/jdecked/twemoji">Twemoji</a> (CC-BY 4.0).
+    </footer>
+
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
